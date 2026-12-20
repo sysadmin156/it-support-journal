@@ -6,3 +6,4 @@
 ## Записи
 - [001. Диагностика сети](journal/001-network-diagnostics.md)
 - [002. Сломанный DNS](journal/002-dns-broken.md)
+- [cheatsheet](journal/cheatsheet.md)
