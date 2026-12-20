@@ -7,6 +7,7 @@
 - [001. Диагностика сети](journal/001-network-diagnostics.md)
 - [002. Сломанный DNS](journal/002-dns-broken.md)
 - [003. Права доступа в Linux](journal/003-permissions.md)
+-[004. Диск и Память](journal/004-disk-space.md)
 
 ## Шпаргалка
 - [Команды Linux для L1 Support](journal/cheatsheet.md)
