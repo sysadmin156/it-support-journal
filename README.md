@@ -13,3 +13,5 @@
 
 ## Шпаргалка
 - [Команды Linux для L1 Support](journal/cheatsheet.md)
+## Скрипты
+- [diag.sh — быстрая диагностика компьютера](scripts/diag.sh)
